@@ -1,0 +1,35 @@
+name: Update Aanbiedingen
+
+on:
+  schedule:
+    # Draait elke nacht om 03:30 UTC (04:30 wintertijd / 05:30 zomertijd NL)
+    - cron: '30 3 * * *'
+  workflow_dispatch: # Zodat je hem ook handmatig met 1 klik kunt starten
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code ophalen
+        uses: actions/checkout@v4
+
+      - name: Python instellen
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Packages installeren
+        run: pip install requests beautifulsoup4
+
+      - name: Aanbiedingen scrapen
+        run: python scrape.py
+
+      - name: aanbiedingen.json opslaan in repo
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add aanbiedingen.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update aanbiedingen.json" && git push)
