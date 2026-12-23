@@ -1,39 +1,1180 @@
 {
-  "updatedAt": "2026-12-23T04:24:12.165238+00:00",
+  "updatedAt": "2026-12-23T06:37:57.710467+00:00",
   "items": {
-    "melk": [],
-    "halfvolle melk": [],
-    "brood": [],
-    "volkorenbrood": [],
-    "eieren": [],
-    "bananen": [],
-    "appels": [],
-    "kipfilet": [],
-    "gehakt": [],
-    "rundergehakt": [],
-    "zalmfilet": [],
-    "koffie": [],
-    "thee": [],
-    "wc-papier": [],
-    "wasmiddel": [],
-    "kwark": [],
-    "yoghurt": [],
-    "hüttenkäse": [],
-    "kaas": [],
-    "boter": [],
-    "pasta": [],
-    "rijst": [],
-    "havermout": [],
-    "olijfolie": [],
-    "blauwe bessen": [],
-    "aardbeien": [],
-    "tomaten": [],
-    "komkommer": [],
-    "uien": [],
-    "aardappelen": [],
-    "broccoli": [],
-    "spinazie": [],
-    "sardines": [],
-    "tonijn": []
+    "melk": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek melk bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=melk&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek melk bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=melk"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek melk bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=melk"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek melk bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=melk"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek melk bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=melk"
+      }
+    ],
+    "brood": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek brood bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=brood&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek brood bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=brood"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek brood bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=brood"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek brood bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=brood"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek brood bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=brood"
+      }
+    ],
+    "eieren": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek eieren bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=eieren&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek eieren bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=eieren"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek eieren bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=eieren"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek eieren bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=eieren"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek eieren bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=eieren"
+      }
+    ],
+    "bananen": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek bananen bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=bananen&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek bananen bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=bananen"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek bananen bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=bananen"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek bananen bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=bananen"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek bananen bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=bananen"
+      }
+    ],
+    "appels": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek appels bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=appels&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek appels bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=appels"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek appels bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=appels"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek appels bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=appels"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek appels bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=appels"
+      }
+    ],
+    "koffie": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek koffie bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=koffie&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek koffie bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=koffie"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek koffie bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=koffie"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek koffie bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=koffie"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek koffie bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=koffie"
+      }
+    ],
+    "thee": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek thee bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=thee&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek thee bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=thee"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek thee bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=thee"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek thee bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=thee"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek thee bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=thee"
+      }
+    ],
+    "kipfilet": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek kipfilet bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=kipfilet&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek kipfilet bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=kipfilet"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek kipfilet bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=kipfilet"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek kipfilet bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=kipfilet"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek kipfilet bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=kipfilet"
+      }
+    ],
+    "gehakt": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek gehakt bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=gehakt&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek gehakt bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=gehakt"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek gehakt bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=gehakt"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek gehakt bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=gehakt"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek gehakt bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=gehakt"
+      }
+    ],
+    "zalm": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek zalm bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=zalm&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek zalm bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=zalm"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek zalm bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=zalm"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek zalm bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=zalm"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek zalm bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=zalm"
+      }
+    ],
+    "kaas": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek kaas bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=kaas&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek kaas bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=kaas"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek kaas bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=kaas"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek kaas bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=kaas"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek kaas bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=kaas"
+      }
+    ],
+    "kwark": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek kwark bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=kwark&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek kwark bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=kwark"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek kwark bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=kwark"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek kwark bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=kwark"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek kwark bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=kwark"
+      }
+    ],
+    "yoghurt": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek yoghurt bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=yoghurt&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek yoghurt bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=yoghurt"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek yoghurt bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=yoghurt"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek yoghurt bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=yoghurt"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek yoghurt bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=yoghurt"
+      }
+    ],
+    "boter": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek boter bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=boter&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek boter bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=boter"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek boter bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=boter"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek boter bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=boter"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek boter bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=boter"
+      }
+    ],
+    "aardappelen": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek aardappelen bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=aardappelen&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek aardappelen bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=aardappelen"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek aardappelen bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=aardappelen"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek aardappelen bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=aardappelen"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek aardappelen bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=aardappelen"
+      }
+    ],
+    "rijst": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek rijst bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=rijst&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek rijst bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=rijst"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek rijst bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=rijst"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek rijst bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=rijst"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek rijst bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=rijst"
+      }
+    ],
+    "pasta": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek pasta bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=pasta&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek pasta bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=pasta"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek pasta bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=pasta"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek pasta bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=pasta"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek pasta bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=pasta"
+      }
+    ],
+    "tomaten": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek tomaten bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=tomaten&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek tomaten bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=tomaten"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek tomaten bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=tomaten"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek tomaten bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=tomaten"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek tomaten bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=tomaten"
+      }
+    ],
+    "komkommer": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek komkommer bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=komkommer&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek komkommer bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=komkommer"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek komkommer bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=komkommer"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek komkommer bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=komkommer"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek komkommer bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=komkommer"
+      }
+    ],
+    "ui": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek ui bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=ui&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek ui bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=ui"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek ui bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=ui"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek ui bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=ui"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek ui bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=ui"
+      }
+    ],
+    "wc-papier": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek wc-papier bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=wc-papier&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek wc-papier bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=wc-papier"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek wc-papier bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=wc-papier"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek wc-papier bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=wc-papier"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek wc-papier bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=wc-papier"
+      }
+    ],
+    "wasmiddel": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek wasmiddel bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=wasmiddel&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek wasmiddel bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=wasmiddel"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek wasmiddel bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=wasmiddel"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek wasmiddel bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=wasmiddel"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek wasmiddel bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=wasmiddel"
+      }
+    ],
+    "vaatwastabletten": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek vaatwastabletten bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=vaatwastabletten&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek vaatwastabletten bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=vaatwastabletten"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek vaatwastabletten bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=vaatwastabletten"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek vaatwastabletten bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=vaatwastabletten"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek vaatwastabletten bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=vaatwastabletten"
+      }
+    ],
+    "chips": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek chips bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=chips&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek chips bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=chips"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek chips bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=chips"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek chips bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=chips"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek chips bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=chips"
+      }
+    ],
+    "cola": [
+      {
+        "store": "Albert Heijn",
+        "storeId": "ah",
+        "product": "Zoek cola bij Albert Heijn",
+        "label": "Bekijk bonus",
+        "price": null,
+        "was": null,
+        "url": "https://www.ah.nl/zoeken?query=cola&tags=bonus"
+      },
+      {
+        "store": "Jumbo",
+        "storeId": "jumbo",
+        "product": "Zoek cola bij Jumbo",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.jumbo.com/zoeken?searchTerms=cola"
+      },
+      {
+        "store": "Lidl",
+        "storeId": "lidl",
+        "product": "Zoek cola bij Lidl",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.lidl.nl/c/zoeken?query=cola"
+      },
+      {
+        "store": "Aldi",
+        "storeId": "aldi",
+        "product": "Zoek cola bij Aldi",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.aldi.nl/zoeken.html?query=cola"
+      },
+      {
+        "store": "Poiesz",
+        "storeId": "poiesz",
+        "product": "Zoek cola bij Poiesz",
+        "label": "Bekijk actie",
+        "price": null,
+        "was": null,
+        "url": "https://www.poiesz-supermarkten.nl/zoeken?q=cola"
+      }
+    ]
   }
 }
